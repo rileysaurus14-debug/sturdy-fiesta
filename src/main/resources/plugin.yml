@@ -1,0 +1,23 @@
+name: ArenaHG
+version: 2.0.0
+main: gg.arena.hg.ArenaHG
+api-version: '26.2'
+author: Arena
+description: Custom Hunger Games survival minigame for Paper 26.2.
+commands:
+  hg:
+    description: Hunger Games controls
+    usage: /hg help
+    permission: arenahg.play
+permissions:
+  arenahg.play:
+    default: true
+  arenahg.kit:
+    description: Allows players to choose their own practice kit
+    default: true
+  arenahg.solo:
+    description: Allows players to start a solo match against AI tributes
+    default: true
+  arenahg.admin:
+    description: Allows server-wide match and arena administration
+    default: op

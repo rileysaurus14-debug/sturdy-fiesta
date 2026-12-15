@@ -1,0 +1,23 @@
+default-mode: HUNGER_GAMES
+default-kit: SWORD
+min-players: 2
+countdown-seconds: 15
+grace-seconds: 10
+round-seconds: 900
+solo-ai-count: 5
+starting-health: 20
+starting-food: 20
+border-size: 250
+allow-sponsors: true
+sponsor-cost: 3
+sponsor-items:
+  - bread
+  - cooked_beef
+  - arrow
+  - golden_apple
+mutators:
+  - CLASSIC
+  - LOW_GRAVITY
+  - DOUBLE_DAMAGE
+  - BLOOD_MOON
+rules: {}
